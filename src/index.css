@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #0b1026;
+  --color-foreground: #f4f7ff;
+  --color-card: #141a38;
+  --color-card-foreground: #f4f7ff;
+  --color-popover: #171e42;
+  --color-popover-foreground: #f4f7ff;
+  --color-primary: #0582ca;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1c2448;
+  --color-secondary-foreground: #d7e2ff;
+  --color-muted: #1a2144;
+  --color-muted-foreground: #8b97c2;
+  --color-accent: #e9b213;
+  --color-accent-foreground: #1a1400;
+  --color-destructive: #ff5c7a;
+  --color-destructive-foreground: #ffffff;
+  --color-success: #21bca5;
+  --color-success-foreground: #04241f;
+  --color-border: #2a3463;
+  --color-input: #222b52;
+  --color-ring: #0582ca;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    min-height: 100dvh;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(5, 130, 202, 0.28), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(233, 178, 19, 0.12), transparent),
+      radial-gradient(ellipse 50% 30% at 0% 100%, rgba(33, 188, 165, 0.1), transparent);
+    background-attachment: fixed;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .glass {
+    background: color-mix(in srgb, var(--color-card) 82%, transparent);
+    backdrop-filter: blur(16px);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-up {
+    animation: fade-up 0.45s ease-out both;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2.4s ease-in-out infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin 1.4s linear infinite;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(5, 130, 202, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(5, 130, 202, 0);
+  }
+}
