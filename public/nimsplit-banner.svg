@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#0582CA" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#0B1026" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="90%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#E9B213" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0B1026" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="10%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#21BCA5" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#0B1026" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0582CA"/>
+      <stop offset="100%" stop-color="#025a8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0B1026"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <rect width="1200" height="630" fill="url(#g3)"/>
+
+  <!-- Logo mark -->
+  <rect x="120" y="195" width="180" height="180" rx="44" fill="#141A38" stroke="#2A3463"/>
+  <rect x="138" y="213" width="144" height="144" rx="32" fill="url(#icon)"/>
+  <path d="M168 318 L210 232 L252 318 Z" fill="#E9B213"/>
+  <path d="M186 318 L210 268 L234 318 Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="210" cy="340" r="10" fill="#21BCA5"/>
+
+  <!-- Wordmark -->
+  <text x="360" y="290" fill="#F4F7FF" font-family="Manrope, Sora, Arial, sans-serif" font-size="92" font-weight="800">NimSplit</text>
+  <text x="360" y="360" fill="#8B97C2" font-family="Manrope, Arial, sans-serif" font-size="28" font-weight="500">Split expenses. Settle instantly with Nimiq.</text>
+  <text x="360" y="410" fill="#0582CA" font-family="Manrope, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">NIMIQ PAY MINI APP</text>
+</svg>
